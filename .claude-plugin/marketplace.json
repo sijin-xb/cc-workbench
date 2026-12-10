@@ -1,0 +1,5 @@
+{
+  "name": "cc-workbench",
+  "owner": { "name": "sijin-xb" },
+  "plugins": [{ "name": "cc-workbench", "source": "./" }]
+}
